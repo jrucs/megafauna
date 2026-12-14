@@ -1,7 +1,12 @@
 # Megafauna
 
 ## Background
+You are a park ranger, bent on introducing extinct megafauna into the National Parks.  You're not alone.  Competing rangers have their own vision.
+
 Players share a single deck, creating giant animals and using events that modify deck, hand and discard.
+
+## Packaging
+Decks are packaged as 100 cards.  Select 80 cards from those 100 for you deck.
 
 ## Elements
 This set has one element, life.
@@ -13,6 +18,6 @@ This set has one resource type: 🌎
 Megafauna extends JRUCS base types:
 
 * Object
-  * Creature
-  * Resource
+  * Animal
+  * Park
 * Event
