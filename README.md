@@ -21,3 +21,5 @@ Megafauna extends JRUCS base types:
   * Animal
   * Park
 * Event
+
+You can play one park a turn.
