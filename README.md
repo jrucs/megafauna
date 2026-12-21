@@ -5,9 +5,6 @@ You are a park ranger, bent on introducing extinct megafauna into the National P
 
 Two players share a single deck, creating giant animals and using events that modify deck, hand and discard.
 
-## Packaging
-Decks are packaged as 100 cards.  Select 80 cards from those 100 for your deck.
-
 ## Elements
 This set has one element, life.
 
@@ -24,7 +21,8 @@ Megafauna extends JRUCS base types:
 
 You can play one park a turn.
 
-## Card Counts
+## Packaging
+Megafauna comes as a ready to play 80 card deck.
 
 | Type | Unique Cards | Total Copies |
 | --- | ---: | ---: |
