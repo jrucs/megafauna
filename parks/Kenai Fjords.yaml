@@ -3,6 +3,7 @@ card:
   quantity: 1
   type: Park
   rules-text:
+    - "Playing Kenai Fjords doesn't count toward your 1 Park per turn."
     - "Tap to produce 🌎."
   flavor-text:
     - "Nearly 40 glaciers flow out of the Harding Icefield, a surviving remnant of the Pleistocene ice ages."

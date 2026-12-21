@@ -3,6 +3,7 @@ card:
   quantity: 1
   type: Park
   rules-text:
+    - "Playing Glacier Bay doesn't count toward your 1 Park per turn."
     - "Tap to produce 🌎."
   flavor-text:
     - "A glacier that filled the entire bay in 1794 has retreated more than 65 miles, revealing a living laboratory of ecological succession."
