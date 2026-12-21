@@ -4,7 +4,7 @@ card:
   type: Event
   cost: 🌎🌎
   rules-text:
-    - "Name a card, then put the top card of the deck into the discard pile. If it's the named card, draw 2 cards. Otherwise, draw 1."
+    - "Name a card. If it is the top card of the deck, put it into play. If you were right, draw two cards. Otherwise draw one."
   flavor-text:
     - "A single liter of meltwater or pinch of permafrost soil holds enough shed environmental DNA to catalog an entire vanished ecosystem."
   prompt:
