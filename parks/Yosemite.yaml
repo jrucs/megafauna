@@ -1,0 +1,19 @@
+card:
+  name: Yosemite
+  quantity: 1
+  type: Park
+  cost: 🌎
+  rules-text:
+    - "Tap to produce 🌎🌎."
+  flavor-text:
+    - "\"No temple made with hands can compare with Yosemite.\" — John Muir"
+  prompt:
+    - "Paint Yosemite Valley at golden hour with El Capitan, Bridalveil Fall, and Half Dome bathed in luminous warm light, in the classic 19th-century oil painting style of Albert Bierstadt."
+    - "Authentic 19th-century oil painting with heavy visible brush strokes and woven canvas texture across the entire card."
+    - "ALL text on the card MUST be visibly hand-painted or hand-drawn by an artist—strictly NO clean computer-printed or typeset fonts anywhere."
+    - "Use bold 19th-century American Western Tuscan / slab-serif signpainter lettering for the card title (\"YOSEMITE\") in the upper left and the type line (\"Park\") in the very bottom-right corner below the parchment sheet, hand-painted in thick warm cream oil paint with rough dark-brown brushed outlines/shadows and canvas grain showing through."
+    - "Inside the rough hand-painted weathered parchment sheet overlaid on the lower foreground, ALL text—both the rules notes and the flavor quote—MUST be strictly LEFT-JUSTIFIED (aligned cleanly to the left margin, NEVER centered) and written in genuine 19th-century frontier naturalist handwriting using a dip pen and fine sepia brush (NOT sans-serif, NOT typeset): rustic organic handwritten print-script for the rules notes, a rough hand-brushed horizontal sepia divider line, and looser flowing cursive handwriting for the flavor quote below it."
+    - "In the very bottom-left corner BELOW the parchment sheet (horizontally aligned with \"Park\" on the right), paint 1 small hand-painted Earth globe (🌎) in matching oil-paint texture."
+    - "Use a vertical Tarot card proportion (2K at 9:16 or 900x1500 at 300 DPI)."
+    - "Uniform thin solid pure-black outer border around all four sides with sharp 90-degree square corners extending all the way to the image edge for print bleed (NO rounded corners, NO white outer margin, NO thick black footer bar)."
+    - "The oil painting MUST continue uninterrupted all the way down to the bottom black border, extending directly behind the bottom-left Earth globe(s) and the bottom-right type line."
