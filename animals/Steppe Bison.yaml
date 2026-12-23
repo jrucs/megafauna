@@ -5,7 +5,7 @@ card:
   cost: 🌎🌎
   combat: X/X
   rules-text:
-    - "X is the number of Steppe Bison in play. When you play Steppe Bison, search the deck for another Steppe Bison and put it in your hand."
+    - "X is the number of Bison in play. When you play Steppe Bison, search the deck for another Steppe Bison and put it in your hand."
   flavor-text:
     - "\"A cold wind blew across the prairie when the last buffalo fell.\" — Sitting Bull"
   prompt:
