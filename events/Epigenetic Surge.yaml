@@ -4,7 +4,7 @@ card:
   type: Event
   cost: 🌎
   rules-text:
-    - "Target Animal gets +3/+3 until end of turn."
+    - "An Animal gets +3/+3 until end of turn."
   flavor-text:
     - "\"Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge.\" — Mary Shelley, Frankenstein"
   prompt:
