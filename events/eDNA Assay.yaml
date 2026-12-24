@@ -4,7 +4,7 @@ card:
   type: Event
   cost: 🌎🌎
   rules-text:
-    - "Name a card. If it is the top card of the deck, put it into play. If you were right, draw two cards. Otherwise draw one."
+    - "Name a card. If it is the top card of the deck, put it into play, otherwise discard it. If you were right, draw two cards, otherwise draw one."
   flavor-text:
     - "A single liter of meltwater or pinch of permafrost soil holds enough shed environmental DNA to catalog an entire vanished ecosystem."
   prompt:
