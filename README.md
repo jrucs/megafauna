@@ -14,12 +14,10 @@ This set has one resource type: 🌎
 ## Types
 Megafauna extends JRUCS base types:
 
-* Object
-  * Animal
-  * Park
-* Event
-
-You can play one park a turn.
+* **Object**
+  * **Animal**
+  * **Park** - You can play one park a turn.
+* **Event**
 
 ## Packaging
 Megafauna comes as a ready to play 80 card deck.
